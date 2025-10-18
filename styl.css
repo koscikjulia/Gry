@@ -1,0 +1,47 @@
+html {
+  overflow: scroll;
+}
+
+section {
+    font-style: Garamond;
+    color: white;
+}
+
+header{
+ background-color: indigo;
+ text-align: center;
+ padding: 2px;   
+}
+
+.lewa{
+background-color: indigo;
+height: 600px;
+  width: 20%;
+  float: left;
+}
+
+.prawa{
+background-color: indigo;
+height: 600px;
+  width: 20%;
+  float: left;
+}
+
+.srodkowa{
+    background-color: black;
+    height: 600px;
+  width: 60%;
+  float: left;
+}
+
+footer{
+    background-color: indigo;
+    height: 150px;
+}
+b{
+    background-color: tomato;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+
